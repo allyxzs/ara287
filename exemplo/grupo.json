@@ -1,0 +1,27 @@
+{
+  "grupo": "Família Exemplo (fictícia)",
+  "membros": [
+    {
+      "nome": "Ana (fictícia)",
+      "mfa": true,
+      "senha_unica": true,
+      "atualizacoes": true,
+      "backup": true,
+      "bloqueio_tela": true
+    },
+    {
+      "nome": "Beto (fictício)",
+      "mfa": false,
+      "senha_unica": false,
+      "atualizacoes": true,
+      "backup": false,
+      "bloqueio_tela": true
+    }
+  ],
+  "mensagens": [
+    {
+      "de": "número desconhecido",
+      "texto": "Oi mãe, troquei de número, sou eu. Faz um Pix urgente pra mim?"
+    }
+  ]
+}
